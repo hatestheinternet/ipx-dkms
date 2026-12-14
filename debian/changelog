@@ -2,7 +2,7 @@ ipx-dkms (1.0.1) noble; urgency=medium
 
   * Fresh checkout to account for p8022 removal
 
- -- Jason Powell <jay@hatesetheinternet.com>  Mon, 14 Dec 2026 01:35:00 +0000 
+ -- Jason Powell <jay@hatesetheinternet.com>  Mon, 14 Dec 2026 01:35:00 +0000
 
 ipx-dkms (1.0.0) noble; urgency=medium
 
